@@ -20,7 +20,7 @@ replace (
 
 require (
 	cloud.google.com/go v0.110.6 // indirect
-	github.com/Azure/azure-sdk-for-go v56.3.0+incompatible
+	github.com/Azure/azure-sdk-for-go v68.0.0+incompatible
 	github.com/Azure/go-autorest/autorest v0.11.24
 	github.com/Azure/go-autorest/autorest/azure/auth v0.4.2
 	github.com/BurntSushi/toml v1.4.1-0.20240526193622-a339e1f7089c // indirect
