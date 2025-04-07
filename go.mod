@@ -1,8 +1,7 @@
 module github.com/tenable/terrascan
 
 go 1.22.1
-
-toolchain go1.22.6
+toolchain go1.24.1
 
 replace (
 	github.com/docker/cli => github.com/docker/cli v25.0.6+incompatible
@@ -62,7 +61,7 @@ require (
 	github.com/stretchr/testify v1.8.4
 	github.com/zclconf/go-cty v1.10.0
 	go.uber.org/zap v1.19.0
-	golang.org/x/sys v0.20.0
+	golang.org/x/sys v0.32.0
 	golang.org/x/tools v0.21.1-0.20240531212143-b6235391adb3 // indirect
 	google.golang.org/api v0.126.0
 	google.golang.org/genproto v0.0.0-20230803162519-f966b187b2e5
